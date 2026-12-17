@@ -18,7 +18,7 @@ In Toolbar: toggle for highlight low scores
 
 
 ### 2. Summary Citations
-	The summary citations allow the user to view where the information was obtained to generate the citation. The user is able to click on the citation which will go to the   linked page in the document.
+The summary citations allow the user to view where the information was obtained to generate the citation. The user is able to click on the citation which will go to the   linked page in the document.
   ![Per-Line Confidence Score Toggle](images/Summary_citation.png)
   
   
