@@ -1,10 +1,8 @@
 # CMSI-4071_BabinDinhRuizMendezWhitney-Miller
-Project submission repo for Fall 2026 CMSI 4071.
-Amelie, Cara, Audrey and Christian
+Project submission repo for Fall 2026 CMSI 4071. The Fall Briefcase team consists of Cara Babin, Amelie Dinh, Audrey Whitney-Miller, and Christian Ruiz Mendez.
 
-User Manual
-Fall 2026 Senior Project
-Cara Babin, Amelie Dinh, Audrey Whitney-Miller, and Christian Ruiz Mendez
+## User Manual
+*Briefcase, Fall 2026 Senior Project*
 
 ### 1. Confidence Score
 The confidence score feature allows the user to see how well the text extraction was performed for each line. The user can toggle to highlight the lines in the document which are below the given threshold.
